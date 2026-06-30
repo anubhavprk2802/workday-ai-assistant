@@ -1,0 +1,67 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# =========================
+# Virtual Environments
+# =========================
+.venv/
+venv/
+env/
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Local Databases
+# =========================
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# =========================
+# Streamlit
+# =========================
+.streamlit/
+
+# =========================
+# OpenAI Codex / Agents
+# =========================
+.codex/
+.codex-cache/
+.codex_session*
+.codex_tmp/
+.agent/
+.agents/
+.logs/
+*.log
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Build / Distribution
+# =========================
+build/
+dist/
+*.egg-info/
